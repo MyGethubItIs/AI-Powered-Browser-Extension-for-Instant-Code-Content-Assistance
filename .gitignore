@@ -46,3 +46,4 @@ dist/
 /blob-report/
 /playwright/.cache/
 tsconfig.tsbuildinfo
+tsconfig.tsbuildinfo
